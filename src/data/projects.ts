@@ -17,7 +17,7 @@ const data: Project[] = [
     subtitle: 'U.S. Environmental Protection Agency',
     image: '/images/projects/epa-environmental-education.jpg',
     date: '2027-01-01',
-    desc: 'Co-PI role (Education Lead). Funded by the U.S. Environmental Protection Agency. January 2027-December 2028. Total award $4.65M plus $1.66M in cost share.',
+    desc: 'Co-PI role (Education Lead). Funded by the U.S. Environmental Protection Agency. January 2027-December 2028. Total award $6,307,106.',
     tech: ['Environmental Education', 'AI-Enhanced Learning'],
     featured: true,
   },
