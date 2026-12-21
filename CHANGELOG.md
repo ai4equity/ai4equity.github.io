@@ -9,6 +9,19 @@ Maintenance instructions for future revision sessions are in
 
 ## December 21, 2026
 
+### Editorial illustrations for all six Grants cards
+
+- Applied the selected editorial print set to all five Funded Projects and
+  the AI4Equity Lab card under Additional Support. The six illustrations share
+  a teal, cream and gold palette and contain no people or text. The CRC image
+  pairs a laptop activity with a matching student worksheet.
+- Updated the six image paths and descriptions in `src/data/projects.ts`.
+  The grant details, keywords and December 21 footer date are unchanged.
+- All 272 tests, formatting, lint, type checking and the production build passed.
+  Checked all six images and alt texts against the selection, confirmed the
+  rendered text was unchanged and verified the layout at 375, 620 and 1280 pixels.
+- **Status: pending deployment.**
+
 ### CRC SEED Grant math lesson planning illustration
 
 - Replaced the workshop scene on Grants with two teachers using a laptop
@@ -20,7 +33,7 @@ Maintenance instructions for future revision sessions are in
   Verified the laptop screen and teachers remained visible at browser widths of
   375, 620 and 1280 pixels.
 - **Status: deployed and verified.** The [Grants](https://ai4equity.github.io/projects)
-  page served the [lesson planning illustration](https://ai4equity.github.io/images/projects/crc-math-lesson-planning.jpg)
+  page served the [lesson planning illustration](https://github.com/ai4equity/ai4equity.github.io/blob/90f0dff8bca930ab92d3a722bbed4b66d2155dad/public/images/projects/crc-math-lesson-planning.jpg)
   with its new alt text. The live file matched the original byte for byte.
   Confirmed **AI Feedback**, **Mathematical Reasoning** and **Teacher PD**
   remained on the card and the award details matched About.

@@ -1,3 +1,6 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
 import { describe, expect, it } from 'vitest';
 
 import projects from '../projects';
@@ -35,10 +38,14 @@ describe('projects data', () => {
     }
   });
 
-  it('image paths start with /', () => {
+  it('uses existing public images with descriptive alt text', () => {
     for (const project of projects) {
       if (project.image) {
         expect(project.image.startsWith('/')).toBe(true);
+        expect(existsSync(join(process.cwd(), 'public', project.image))).toBe(
+          true,
+        );
+        expect(project.imageAlt?.trim()).toBeTruthy();
       }
     }
   });
