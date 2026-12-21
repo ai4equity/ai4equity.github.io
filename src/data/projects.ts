@@ -11,7 +11,11 @@ export interface Project {
   featured?: boolean;
 }
 
-const data: Project[] = [
+interface Grant extends Project {
+  award: number;
+}
+
+const grants: Grant[] = [
   {
     title:
       'Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to Support Student Mathematical Reasoning',
@@ -21,7 +25,8 @@ const data: Project[] = [
     imageAlt:
       'A laptop shows arrays of colored squares and a feedback bubble beside a student worksheet and counting cubes.',
     date: '2027-02-01',
-    desc: 'PI role. February 2027–January 2029. Total award $50,000.',
+    desc: 'PI role. February 2027–January 2029.',
+    award: 50_000,
     tech: ['AI Feedback', 'Mathematical Reasoning', 'Teacher PD'],
     featured: true,
   },
@@ -33,7 +38,8 @@ const data: Project[] = [
     imageAlt:
       'A tablet shows a wetland beside a field notebook, a leaf and a magnifying glass.',
     date: '2027-01-01',
-    desc: 'Co-PI role (Education Lead). Funded by the U.S. Environmental Protection Agency. January 2027-December 2028. Total award $6,307,106.',
+    desc: 'Co-PI role (Education Lead). Funded by the U.S. Environmental Protection Agency. January 2027-December 2028.',
+    award: 6_307_106,
     tech: ['Environmental Education', 'AI-Enhanced Learning'],
     featured: true,
   },
@@ -45,7 +51,8 @@ const data: Project[] = [
     imageAlt:
       'A chalkboard and a tablet show two ways to draw a right triangle, with a ruler and protractor below.',
     date: '2026-01-01',
-    desc: "PI role. Teacher-led design and implementation of generative AI-supported mathematics instruction. Funded by Anne's College, Florida State University. Total award $25,214.",
+    desc: "PI role. Teacher-led design and implementation of generative AI-supported mathematics instruction. Funded by Anne's College, Florida State University.",
+    award: 25_214,
     tech: ['Generative AI', 'Mathematics Instruction', 'Teacher-Led Design'],
     featured: true,
   },
@@ -56,7 +63,8 @@ const data: Project[] = [
     imageAlt:
       'An open book, a tablet and a phone show the same winding path through hills.',
     date: '2025-06-01',
-    desc: 'PI role. Examination of an open-source chatbot enhanced by customized datasets and open educational resources. Funded by Florida State University. Total award $20,000.',
+    desc: 'PI role. Examination of an open-source chatbot enhanced by customized datasets and open educational resources. Funded by Florida State University.',
+    award: 20_000,
     tech: ['Educational Chatbots', 'Open Educational Resources', 'Equity'],
     featured: true,
   },
@@ -67,7 +75,8 @@ const data: Project[] = [
     imageAlt:
       'A dotted line links source documents to a chat bubble and a tablet displaying a chart.',
     date: '2025-04-01',
-    desc: "PI role. Large language model-powered retrieval-augmented generation chatbot and dashboard pipelines for students' academic success. Total award $20,000.",
+    desc: "PI role. Large language model-powered retrieval-augmented generation chatbot and dashboard pipelines for students' academic success.",
+    award: 20_000,
     tech: ['Large Language Models', 'RAG', 'Dashboards'],
     featured: true,
   },
@@ -79,9 +88,21 @@ const data: Project[] = [
     imageAlt:
       'Two laptops flank an open research notebook with charts on a shared lab table.',
     date: '2024-08-01',
-    desc: 'Director role. Funded support for launching AI4Equity Lab at Florida State University. Total award $9,950.',
+    desc: 'Director role. Funded support for launching AI4Equity Lab at Florida State University.',
+    award: 9_950,
     tech: ['AI4Equity', 'Learning Technologies', 'Online Learning'],
   },
 ];
+
+export const awardFormat = new Intl.NumberFormat('en-US', {
+  style: 'currency',
+  currency: 'USD',
+  maximumFractionDigits: 0,
+});
+
+const data = grants.map((grant) => ({
+  ...grant,
+  desc: `${grant.desc} Total award ${awardFormat.format(grant.award)}.`,
+}));
 
 export default data;

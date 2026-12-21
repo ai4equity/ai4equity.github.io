@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 
 import Cell from '@/components/Projects/Cell';
 import PageWrapper from '@/components/Template/PageWrapper';
-import data from '@/data/projects';
+import data, { awardFormat } from '@/data/projects';
 import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
@@ -14,12 +14,17 @@ export const metadata: Metadata = createPageMetadata({
 export default function ProjectsPage() {
   const featuredProjects = data.filter((p) => p.featured);
   const otherProjects = data.filter((p) => !p.featured);
+  const totalFunding = data.reduce((sum, project) => sum + project.award, 0);
 
   return (
     <PageWrapper>
       <section className="projects-page">
         <header className="projects-header">
           <h1 className="page-title">Grants</h1>
+          <p className="funding-summary">
+            <strong>{awardFormat.format(totalFunding)}</strong> in total funding
+            raised
+          </p>
         </header>
 
         {featuredProjects.length > 0 && (
