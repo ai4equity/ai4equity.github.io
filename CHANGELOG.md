@@ -7,6 +7,26 @@ on September 29, 2026; earlier history remains in Git.
 Maintenance instructions for future revision sessions are in
 [AGENTS.md](./AGENTS.md#revision-record-standing-instruction).
 
+## December 21, 2026
+
+### CRC SEED Grant for K-12 mathematics teaching
+
+- Added “Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to
+  Support Student Mathematical Reasoning” as the first award on Grants and in
+  Funded Work on About. Songhee Han is PI on this $50,000 Florida State
+  University Council on Research and Creativity (CRC) SEED Grant, which runs
+  from February 2027 through January 2029.
+- Added an AI-generated illustration of a teacher comparing feedback with
+  student work. Updated the shared footer and its test to December 21, 2026.
+- All 271 tests, formatting, type checking, lint and the production build passed. Both
+  exported pages showed the correct award details and retained the EPA amount.
+  The exported illustration matched the source file. Both entries fit at
+  browser widths of 375, 620 and 1280 pixels.
+- **Status: blocked before deployment.** The revision is on local branch
+  `feat/crc-seed-ai-feedback`. GitHub rejected the local Git credentials and
+  the connector lacked write access to the website repository. No pull request
+  or deployment has started.
+
 ## September 29, 2026
 
 ### Session closeout
