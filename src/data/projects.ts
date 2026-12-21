@@ -58,12 +58,13 @@ const grants: Grant[] = [
   },
   {
     title: 'Advancing Equity in Online Learning',
-    subtitle: 'Florida State University',
+    subtitle:
+      'Florida State University Council on Research and Creativity (CRC), First Year Assistant Professor (FYAP) Grant',
     image: '/images/projects/editorial/tabletop/online-equity.jpg',
     imageAlt:
       'An open book, a tablet and a phone show the same winding path through hills.',
     date: '2025-06-01',
-    desc: 'PI role. Examination of an open-source chatbot enhanced by customized datasets and open educational resources. Funded by Florida State University.',
+    desc: 'PI role. Examination of an open-source chatbot enhanced by customized datasets and open educational resources.',
     award: 20_000,
     tech: ['Educational Chatbots', 'Open Educational Resources', 'Equity'],
     featured: true,

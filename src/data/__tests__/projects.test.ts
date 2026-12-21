@@ -3,9 +3,29 @@ import { join } from 'node:path';
 
 import { describe, expect, it } from 'vitest';
 
+import { aboutMarkdown } from '../about';
 import projects from '../projects';
 
 describe('projects data', () => {
+  it('credits the CRC for both the SEED and FYAP awards on Grants and About', () => {
+    const funder =
+      'Florida State University Council on Research and Creativity (CRC)';
+    for (const [title, program] of [
+      ['Strengthening and Assessing K-12 Teachers', 'SEED Grant'],
+      [
+        'Advancing Equity in Online Learning',
+        'First Year Assistant Professor (FYAP) Grant',
+      ],
+    ]) {
+      const grant = projects.find((project) => project.title.startsWith(title));
+      const entry = aboutMarkdown
+        .split('\n')
+        .find((line) => line.startsWith(`- ${title}`));
+      expect(grant?.subtitle).toBe(`${funder}, ${program}`);
+      expect(entry).toContain(`${funder}, ${program}`);
+    }
+  });
+
   it('exports an array of projects', () => {
     expect(Array.isArray(projects)).toBe(true);
     expect(projects.length).toBeGreaterThan(0);
