@@ -29,7 +29,7 @@ export default function Cell({ data }: CellProps) {
         <div className="project-card-image">
           <Image
             src={image}
-            alt={title}
+            alt={data.imageAlt ?? title}
             width={PROJECT_IMAGE.width}
             height={PROJECT_IMAGE.height}
             sizes="(max-width: 600px) 100vw, 50vw"

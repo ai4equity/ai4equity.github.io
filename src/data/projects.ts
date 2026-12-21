@@ -3,6 +3,7 @@ export interface Project {
   subtitle?: string;
   link?: string;
   image?: string;
+  imageAlt?: string;
   visualTone?: 'teal' | 'coral' | 'gold' | 'violet';
   date: string;
   desc: string;
@@ -16,7 +17,9 @@ const data: Project[] = [
       'Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to Support Student Mathematical Reasoning',
     subtitle:
       'Florida State University Council on Research and Creativity (CRC), SEED Grant',
-    image: '/images/projects/crc-seed-teacher-pd.jpg',
+    image: '/images/projects/crc-math-lesson-planning.jpg',
+    imageAlt:
+      'Two teachers use a laptop to review AI feedback on a math lesson plan with a 4-by-6 array of colored tiles.',
     date: '2027-02-01',
     desc: 'PI role. February 2027–January 2029. Total award $50,000.',
     tech: ['AI Feedback', 'Mathematical Reasoning', 'Teacher PD'],
