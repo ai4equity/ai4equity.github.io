@@ -11,8 +11,9 @@ Maintenance instructions for future revision sessions are in
 
 ### Total funding and CRC award attribution
 
-- **Pending deployment.** The Grants header shows **$6,432,270 in total
-  funding raised**. Investigator roles remain on the individual project cards.
+- **Deployed and verified.** The [Grants](https://ai4equity.github.io/projects)
+  header shows **$6,432,270 in total funding raised**. Investigator roles
+  remain on the individual project cards.
 - The header and cards use the same award amounts in `src/data/projects.ts`.
   The total combines $6,422,320 across five funded projects, including the
   full EPA consortium award, with $9,950 in support for launching AI4Equity Lab.
@@ -24,6 +25,13 @@ Maintenance instructions for future revision sessions are in
   passed. Checked both pages at 320, 375, 620 and 1280 pixels. Verified
   the total, both CRC grants, December 21 footer and favicon in the export.
   Recorded the existing icon’s source and MIT license in the README and public files.
+- Verified the sum of the six live cards, the two CRC programs on Grants
+  and [About](https://ai4equity.github.io/about#funded-work), the footer
+  and the icon files. The navigation links work without trailing slashes.
+  The variants `/projects/` and `/about/` returned 404.
+- [PR #20](https://github.com/ai4equity/ai4equity.github.io/pull/20) merged as
+  [`09f1f05`](https://github.com/ai4equity/ai4equity.github.io/commit/09f1f057023f7bbb8323a50487f79df6d03353b3).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50905883606) succeeded.
 
 ### A3 tabletop illustrations for all six Grants cards
 
