@@ -18,10 +18,14 @@ Maintenance instructions for future revision sessions are in
   from February 2027 through January 2029.
 - Added an AI-generated illustration of a teacher comparing feedback with
   student work. Updated the shared footer and its test to December 21, 2026.
-- All 271 tests, type checking, lint and the production build passed. Both
+- All 271 tests, formatting, type checking, lint and the production build passed. Both
   exported pages showed the correct award details and retained the EPA amount.
-  The exported illustration matched the source file.
-- **Status: pending deployment.**
+  The exported illustration matched the source file. Both entries fit at
+  browser widths of 375, 620 and 1280 pixels.
+- **Status: blocked before deployment.** The revision is on local branch
+  `feat/crc-seed-ai-feedback`. GitHub rejected the local Git credentials and
+  the connector lacked write access to the website repository. No pull request
+  or deployment has started.
 
 ## September 29, 2026
 
