@@ -16,7 +16,13 @@ Maintenance instructions for future revision sessions are in
   Reasoning**. The award details and December 21 footer date are unchanged.
 - All 271 tests, formatting, lint, type checking and the production build passed.
   Confirmed all three keywords and the new image fit at 375, 620 and 1280 pixels.
-- **Status: pending deployment.**
+- **Status: deployed and verified.** The live [Grants](https://ai4equity.github.io/projects)
+  card showed all three keywords and used the new illustration, which matched
+  the exported file byte for byte. The title, PI role, funder, dates and award
+  still matched [About](https://ai4equity.github.io/about#funded-work).
+- [PR #12](https://github.com/ai4equity/ai4equity.github.io/pull/12) merged as
+  [`6763db9`](https://github.com/ai4equity/ai4equity.github.io/commit/6763db91b51facfe5fb30123a0235c4725d49d77).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50854033166) succeeded.
 
 ### CRC SEED Grant for K-12 mathematics teaching
 
