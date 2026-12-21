@@ -9,6 +9,15 @@ Maintenance instructions for future revision sessions are in
 
 ## December 21, 2026
 
+### CRC SEED Grant illustration and keywords
+
+- Replaced the individual teacher illustration on Grants with a workshop
+  scene. Added **Teacher PD** alongside **AI Feedback** and **Mathematical
+  Reasoning**. The award details and December 21 footer date are unchanged.
+- All 271 tests, formatting, lint, type checking and the production build passed.
+  Confirmed all three keywords and the new image fit at 375, 620 and 1280 pixels.
+- **Status: pending deployment.**
+
 ### CRC SEED Grant for K-12 mathematics teaching
 
 - Added “Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to

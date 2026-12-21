@@ -16,10 +16,10 @@ const data: Project[] = [
       'Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to Support Student Mathematical Reasoning',
     subtitle:
       'Florida State University Council on Research and Creativity (CRC), SEED Grant',
-    image: '/images/projects/crc-seed-ai-feedback.jpg',
+    image: '/images/projects/crc-seed-teacher-pd.jpg',
     date: '2027-02-01',
     desc: 'PI role. February 2027–January 2029. Total award $50,000.',
-    tech: ['AI Feedback', 'Mathematical Reasoning'],
+    tech: ['AI Feedback', 'Mathematical Reasoning', 'Teacher PD'],
     featured: true,
   },
   {
