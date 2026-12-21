@@ -19,7 +19,14 @@ Maintenance instructions for future revision sessions are in
 - All 272 tests, formatting, lint, type checking and the production build passed.
   Verified the laptop screen and teachers remained visible at browser widths of
   375, 620 and 1280 pixels.
-- **Status: pending deployment.**
+- **Status: deployed and verified.** The [Grants](https://ai4equity.github.io/projects)
+  page served the [lesson planning illustration](https://ai4equity.github.io/images/projects/crc-math-lesson-planning.jpg)
+  with its new alt text. The live file matched the original byte for byte.
+  Confirmed **AI Feedback**, **Mathematical Reasoning** and **Teacher PD**
+  remained on the card and the award details matched About.
+- [PR #14](https://github.com/ai4equity/ai4equity.github.io/pull/14) merged as
+  [`90f0dff`](https://github.com/ai4equity/ai4equity.github.io/commit/90f0dff8bca930ab92d3a722bbed4b66d2155dad).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50855238971) succeeded.
 
 ### CRC SEED Grant illustration and keywords
 
