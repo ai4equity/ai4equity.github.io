@@ -13,6 +13,17 @@ export interface Project {
 const data: Project[] = [
   {
     title:
+      'Strengthening and Assessing K-12 Teachers’ Judgment of AI Feedback to Support Student Mathematical Reasoning',
+    subtitle:
+      'Florida State University Council on Research and Creativity (CRC), SEED Grant',
+    image: '/images/projects/crc-seed-ai-feedback.jpg',
+    date: '2027-02-01',
+    desc: 'PI role. February 2027–January 2029. Total award $50,000.',
+    tech: ['AI Feedback', 'Mathematical Reasoning'],
+    featured: true,
+  },
+  {
+    title:
       'A National Consortium for Just-in-Time, AI-Enhanced, Place-Based Environmental Education Training',
     subtitle: 'U.S. Environmental Protection Agency',
     image: '/images/projects/epa-environmental-education.jpg',
