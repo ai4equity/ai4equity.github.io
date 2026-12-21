@@ -9,6 +9,22 @@ Maintenance instructions for future revision sessions are in
 
 ## December 21, 2026
 
+### Total funding and CRC award attribution
+
+- **Pending deployment.** The Grants header shows **$6,432,270 in total
+  funding raised**. Investigator roles remain on the individual project cards.
+- The header and cards use the same award amounts in `src/data/projects.ts`.
+  The total combines $6,422,320 across five funded projects, including the
+  full EPA consortium award, with $9,950 in support for launching AI4Equity Lab.
+- Credited the Florida State University Council on Research and Creativity
+  (CRC) for Advancing Equity in Online Learning on Grants and About. Kept
+  its $20,000 First Year Assistant Professor (FYAP) Grant distinct from the
+  $50,000 SEED Grant.
+- All 275 tests, formatting, lint, type checking and the production build
+  passed. Checked both pages at 320, 375, 620 and 1280 pixels. Verified
+  the total, both CRC grants, December 21 footer and favicon in the export.
+  Recorded the existing icon’s source and MIT license in the README and public files.
+
 ### A3 tabletop illustrations for all six Grants cards
 
 - Replaced the earlier artwork with the selected A3 series to remove the

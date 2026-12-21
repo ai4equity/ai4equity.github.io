@@ -30,6 +30,25 @@
   margin-bottom: 3rem;
 }
 
+.funding-summary {
+  margin: 0.75rem 0 0.25rem;
+  font-size: var(--text-md);
+  line-height: var(--leading-tight);
+  text-wrap: balance;
+}
+
+.funding-summary strong {
+  color: var(--color-accent);
+  font-size: var(--text-xl);
+  font-weight: var(--font-weight-bold);
+}
+
+@media screen and (max-width: 440px) {
+  .funding-summary strong {
+    display: block;
+  }
+}
+
 .projects-section-title {
   font-size: var(--text-sm);
   font-weight: var(--font-weight-bold);
