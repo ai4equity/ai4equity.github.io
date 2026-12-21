@@ -18,14 +18,17 @@ Maintenance instructions for future revision sessions are in
   from February 2027 through January 2029.
 - Added an AI-generated illustration of a teacher comparing feedback with
   student work. Updated the shared footer and its test to December 21, 2026.
-- All 271 tests, formatting, type checking, lint and the production build passed. Both
-  exported pages showed the correct award details and retained the EPA amount.
-  The exported illustration matched the source file. Both entries fit at
-  browser widths of 375, 620 and 1280 pixels.
-- **Status: blocked before deployment.** The revision is on local branch
-  `feat/crc-seed-ai-feedback`. GitHub rejected the local Git credentials and
-  the connector lacked write access to the website repository. No pull request
-  or deployment has started.
+- All 271 tests, formatting, type checking, lint and the production build passed
+  locally. The entries fit at browser widths of 375, 620 and 1280 pixels.
+- **Status: deployed and verified.** After Git sign-in was restored, the
+  [Grants](https://ai4equity.github.io/projects) and
+  [About](https://ai4equity.github.io/about#funded-work) pages showed the new
+  grant first with the correct title, PI role, funder, dates and amount. Both
+  retained the EPA amount of $6,307,106 and displayed the December 21 footer.
+  The live illustration matched the source file byte for byte.
+- [PR #10](https://github.com/ai4equity/ai4equity.github.io/pull/10) merged as
+  [`0145487`](https://github.com/ai4equity/ai4equity.github.io/commit/0145487186110d5890c5f80316955d5447819ba3).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50853094837) succeeded.
 
 ## September 29, 2026
 
