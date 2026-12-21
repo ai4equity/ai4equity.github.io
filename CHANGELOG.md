@@ -22,7 +22,12 @@ Maintenance instructions for future revision sessions are in
 - All 272 tests, formatting, lint, type checking and the production build
   passed. Verified the six exported files against the selected images and
   checked the card layout at 375, 620 and 1280 pixels.
-- **Pending deployment.** The local Grants page passed the image and text checks.
+- **Deployed and verified.** The [Grants page](https://ai4equity.github.io/projects)
+  served all six selected A3 images byte for byte with their updated alt
+  texts. All visible grant text matched the previous release.
+- [PR #18](https://github.com/ai4equity/ai4equity.github.io/pull/18) merged as
+  [`5a0ecb5`](https://github.com/ai4equity/ai4equity.github.io/commit/5a0ecb5be9858a7faeaf37565827f618ebe0bb7b).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50863672986) succeeded.
 
 ### Editorial illustrations for all six Grants cards
 
