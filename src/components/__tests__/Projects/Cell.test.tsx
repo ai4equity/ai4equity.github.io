@@ -30,7 +30,13 @@ describe('Cell', () => {
     expect(screen.getByText('2023')).toBeInTheDocument();
   });
 
-  it('renders project image with alt text', () => {
+  it('uses the illustration description when provided', () => {
+    const imageAlt = 'Two teachers review a math lesson plan on a laptop.';
+    render(<Cell data={{ ...mockProject, imageAlt }} />);
+    expect(screen.getByRole('img', { name: imageAlt })).toBeInTheDocument();
+  });
+
+  it('uses the project title when no image description is provided', () => {
     render(<Cell data={mockProject} />);
     const image = screen.getByAltText(mockProject.title);
     expect(image).toBeInTheDocument();

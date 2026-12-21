@@ -9,6 +9,18 @@ Maintenance instructions for future revision sessions are in
 
 ## December 21, 2026
 
+### CRC SEED Grant math lesson planning illustration
+
+- Replaced the workshop scene on Grants with two teachers using a laptop
+  to plan a math lesson and review AI feedback. Kept the three keywords,
+  award details and December 21 footer date unchanged.
+- Added descriptive alt text for the new illustration. Other cards keep
+  their existing titles as the default alt text.
+- All 272 tests, formatting, lint, type checking and the production build passed.
+  Verified the laptop screen and teachers remained visible at browser widths of
+  375, 620 and 1280 pixels.
+- **Status: pending deployment.**
+
 ### CRC SEED Grant illustration and keywords
 
 - Replaced the individual teacher illustration on Grants with a workshop
