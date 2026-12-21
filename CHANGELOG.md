@@ -20,7 +20,13 @@ Maintenance instructions for future revision sessions are in
 - All 272 tests, formatting, lint, type checking and the production build passed.
   Checked all six images and alt texts against the selection, confirmed the
   rendered text was unchanged and verified the layout at 375, 620 and 1280 pixels.
-- **Status: pending deployment.**
+- **Status: deployed and verified.** The [Grants page](https://ai4equity.github.io/projects)
+  displayed all six new image paths and descriptions. Each live image matched
+  the approved Style A file byte for byte. All visible grant text matched the
+  previous release.
+- [PR #16](https://github.com/ai4equity/ai4equity.github.io/pull/16) merged as
+  [`58573c1`](https://github.com/ai4equity/ai4equity.github.io/commit/58573c12593fc98c56ff54319492453fdd429eea).
+  The [GitHub Pages deployment](https://github.com/ai4equity/ai4equity.github.io/actions/runs/50860220498) succeeded.
 
 ### CRC SEED Grant math lesson planning illustration
 
