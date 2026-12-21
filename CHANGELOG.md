@@ -9,6 +9,21 @@ Maintenance instructions for future revision sessions are in
 
 ## December 21, 2026
 
+### A3 tabletop illustrations for all six Grants cards
+
+- Replaced the earlier artwork with the selected A3 series to remove the
+  decorative sparkles. All six images show learning or research materials
+  from above on a gold tabletop. The CRC card pairs a laptop displaying math
+  activities and feedback with a student worksheet and counting cubes.
+- Added the artwork under `public/images/projects/editorial/tabletop/`,
+  updated the six image paths and alt texts in `src/data/projects.ts` and
+  documented the style in `AGENTS.md`. The grant details, keywords and
+  December 21 footer date are unchanged.
+- All 272 tests, formatting, lint, type checking and the production build
+  passed. Verified the six exported files against the selected images and
+  checked the card layout at 375, 620 and 1280 pixels.
+- **Pending deployment.** The local Grants page passed the image and text checks.
+
 ### Editorial illustrations for all six Grants cards
 
 - Applied the selected editorial print set to all five Funded Projects and
